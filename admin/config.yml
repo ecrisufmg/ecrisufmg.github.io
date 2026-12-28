@@ -57,9 +57,7 @@ collections:
             fields:
               - { label: "Rótulo", name: label, widget: string, i18n: true }
               - { label: "URL", name: url, widget: string }
-          - { label: "Privacidade: o que as estatísticas registram", name: privacyStats, widget: text, i18n: true, hint: "Descreve o que o Umami registra de fato. Só mude se a configuração das estatísticas mudar." }
-          - { label: "Privacidade: o que não é guardado", name: privacyData, widget: text, i18n: true }
-          - { label: "Privacidade: outros dados e vídeos", name: privacyOther, widget: text, i18n: true }
+          - { label: "Aviso de privacidade", name: privacy, widget: text, i18n: true, hint: "Curto, e fiel ao que as estatísticas registram de fato." }
 
   # ==================================================================
   # Eventos (site/src/content/events)
